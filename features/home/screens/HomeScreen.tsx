@@ -11,6 +11,7 @@ import { Images } from 'constants/images';
 import { useState } from 'react';
 import AccountsScreen from 'features/accounts/screens/AccountsScreen';
 import AccountDetailsScreen from 'features/accounts/screens/AccountDetailsScreen';
+import CreditCardScreen from 'features/accounts/screens/CreditCardScreen';
 
 export default function HomeScreen() {
  const [activeTab, setActiveTab] = useState('Home');
@@ -26,6 +27,8 @@ export default function HomeScreen() {
      />
     ) : activeTab === 'Accounts' ? (
      <AccountsScreen onBack={() => setActiveTab('Home')} />
+    ) : activeTab === 'Cards' ? (
+     <CreditCardScreen onBack={() => setActiveTab('Home')} />
     ) : (
      <>
       {/* Header */}
